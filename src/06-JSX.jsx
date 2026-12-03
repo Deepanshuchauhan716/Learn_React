@@ -53,4 +53,20 @@ function LightSwitch() {
     )
 }
 
-export { LightSwitch };
+
+function Counter(){
+
+    const[count,setCount] = useState(0);
+
+    return(
+        <div>
+            <h1>You click {count} time</h1>
+
+            <button onClick={()=>{
+                setCount(count+1);
+            }}>click me</button>
+        </div>
+    );
+}
+
+export {LightSwitch,Counter};
