@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Component ,Navbar,Footer} from "./ReactDepth/01-JSX";
 import { Mybutton } from "./ReactDepth/02-JSX";
 import { Counter ,ShowData,DeleteItem,Inp,Display} from "./ReactDepth/03-JSX";
+import { MyComponent,UserList} from "./ReactDepth/04-JSX";
 
 function App(){
 const[name,setName] = useState("");
@@ -19,8 +20,10 @@ const[name,setName] = useState("");
             <ShowData></ShowData>
             <DeleteItem></DeleteItem>
             <Inp></Inp> */}
-            <Inp setName={name}></Inp>
-            <Display name={name}></Display>
+            {/* <Inp setName={name}></Inp>
+            <Display name={name}></Display> */}
+            {/* <MyComponent></MyComponent> */}
+            <UserList></UserList>
         </div>
 
     )
