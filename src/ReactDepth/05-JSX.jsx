@@ -55,4 +55,30 @@ function MultipleInp(){
   )
 }
 
+
+// 🟠 Level 3: Form Submit aur Validation
+
+// 1. Problem: Button dabate hi page refresh ho jata hai
+// Normal HTML mein jab aap form submit karte ho (Submit button dabate ho), toh browser default roop se page ko refresh kar deta hai.
+
+// React mein humein page refresh nahi chahiye (warna saara data gayab ho jayega aur app slow lagega). Isliye hum ek special function use karte hain: e.preventDefault().
+
+const handleSubmit = (e) =>{
+  e.preventDefault();
+  console.log("Form submit");
+}
+
+
+// 2. Validation (Check karna ki data sahi hai ya nahi)
+// Form submit karne se pehle humein check karna chahiye ki user ne sahi data daala hai ya nahi. Jaise:
+
+// Naam khaali toh nahi hai?
+
+// Email mein @ hai ya nahi?
+
+// Password 6 letter se bada hai ya nahi?
+
+// Agar data galat hai, toh hum alert dikha sakte hain ya error message screen par dikha sakte hain.
+
+
 export{SingleInp,MultipleInp};
