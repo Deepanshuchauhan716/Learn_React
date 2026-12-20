@@ -1,0 +1,7 @@
+.btn{
+  height: 30px;
+  width: 100px;
+  outline: none;
+  border: 1px solid black;
+  margin-right: 10px;
+}
